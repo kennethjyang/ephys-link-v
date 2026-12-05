@@ -8,19 +8,19 @@ authors = [
 ]
 requires-python = ">=3.14"
 dependencies = [
-    "fastapi[standard]==0.142.2",
-    "httpx>=0.28.1",
-    "pydantic==2.13.5",
-    "sensapex==1.504.3",
-    "typer>=0.27.2",
-    "uvicorn==0.54.0",
+    "fastapi[standard]==0.165.0",
+    "httpx>=0.29.0",
+    "pydantic==2.14.4",
+    "sensapex==1.504.4",
+    "typer>=0.29.3",
+    "uvicorn==0.55.0",
 ]
 
 [project.scripts]
 el = "ephys_link.main:app"
 
 [build-system]
-requires = ["uv_build>=0.12.23,<0.13.0"]
+requires = ["uv_build>=0.13.12,<0.14.0"]
 build-backend = "uv_build"
 
 [tool.pytest.ini_options]
@@ -45,11 +45,11 @@ preset = "strict"
 
 [dependency-groups]
 dev = [
-    "lefthook>=2.1.15",
+    "lefthook>=2.2.4",
     "pyinstaller>=6.22.3",
-    "pyrefly>=1.3.2",
-    "pytest>=9.1.1",
+    "pyrefly>=1.5.1",
+    "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
-    "pytest-mock>=3.16.0",
-    "ruff>=0.16.9",
+    "pytest-mock>=3.17.0",
+    "ruff>=0.17.6",
 ]
